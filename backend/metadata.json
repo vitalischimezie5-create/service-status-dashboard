@@ -1,0 +1,62 @@
+{
+  "buildx.build.provenance": {
+    "builder": {
+      "id": ""
+    },
+    "buildType": "https://mobyproject.org/buildkit@v1",
+    "materials": [
+      {
+        "uri": "pkg:docker/node@20-alpine?platform=linux%2Farm64",
+        "digest": {
+          "sha256": "fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293"
+        }
+      }
+    ],
+    "invocation": {
+      "configSource": {
+        "entryPoint": "Dockerfile"
+      },
+      "parameters": {
+        "frontend": "dockerfile.v0",
+        "args": {
+          "no-cache": ""
+        },
+        "locals": [
+          {
+            "name": "context"
+          },
+          {
+            "name": "dockerfile"
+          }
+        ],
+        "root": {
+          "configSource": {
+            "path": "Dockerfile"
+          },
+          "request": {
+            "args": {
+              "no-cache": "",
+              "vcs:localdir:context": "backend",
+              "vcs:localdir:dockerfile": "backend",
+              "vcs:revision": "44d231a028332a35483b49baab13f076f46cef60",
+              "vcs:source": "https://github.com/Ops-Smith/service-status-dashboard.git"
+            }
+          }
+        },
+        "compatibilityVersion": 30
+      },
+      "environment": {
+        "dockerfileVersion": "1.27.0",
+        "platform": "linux/arm64"
+      }
+    }
+  },
+  "buildx.build.ref": "desktop-linux/desktop-linux/hf351z7vatvfdjhyk9fbfz2a5",
+  "containerimage.descriptor": {
+    "mediaType": "application/vnd.oci.image.index.v1+json",
+    "digest": "sha256:992d8c4c414fc58cd51712fab580cf256366ab830cffda30f4c6b2c906aa7cbf",
+    "size": 856
+  },
+  "containerimage.digest": "sha256:992d8c4c414fc58cd51712fab580cf256366ab830cffda30f4c6b2c906aa7cbf",
+  "image.name": "docker.io/aviddean/service-status-dashboard-backend:v1.0.0"
+}

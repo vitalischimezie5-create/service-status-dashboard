@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api/services";
+const API_URL = "/api/services";
 
 const serviceList = document.getElementById("service-list");
 const loading = document.getElementById("loading");
