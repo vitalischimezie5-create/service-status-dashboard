@@ -36,10 +36,8 @@
           "request": {
             "args": {
               "no-cache": "",
-              "vcs:localdir:context": "backend",
-              "vcs:localdir:dockerfile": "backend",
-              "vcs:revision": "44d231a028332a35483b49baab13f076f46cef60",
-              "vcs:source": "https://github.com/Ops-Smith/service-status-dashboard.git"
+              "vcs:revision": "69231291f5686cf07d425280ce866195f4080976",
+              "vcs:source": "https://github.com/AvidDean/service-status-dashboard.git"
             }
           }
         },
@@ -51,12 +49,12 @@
       }
     }
   },
-  "buildx.build.ref": "desktop-linux/desktop-linux/hf351z7vatvfdjhyk9fbfz2a5",
+  "buildx.build.ref": "desktop-linux/desktop-linux/uy36xbk8g9w69ibzhsgry1ngb",
   "containerimage.descriptor": {
     "mediaType": "application/vnd.oci.image.index.v1+json",
-    "digest": "sha256:992d8c4c414fc58cd51712fab580cf256366ab830cffda30f4c6b2c906aa7cbf",
+    "digest": "sha256:0bdc3a24da6c4068c4116f4608ce3b18f0dc25ba9762a285ebfb487193eb48c7",
     "size": 856
   },
-  "containerimage.digest": "sha256:992d8c4c414fc58cd51712fab580cf256366ab830cffda30f4c6b2c906aa7cbf",
+  "containerimage.digest": "sha256:0bdc3a24da6c4068c4116f4608ce3b18f0dc25ba9762a285ebfb487193eb48c7",
   "image.name": "docker.io/aviddean/service-status-dashboard-backend:v1.0.0"
 }
